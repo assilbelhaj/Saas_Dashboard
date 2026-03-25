@@ -1,0 +1,12 @@
+{
+  "name": "ai-powered-saas-analytics-dashboard",
+  "private": true,
+  "scripts": {
+    "dev:client": "npm --prefix client run dev",
+    "dev:server": "npm --prefix server run dev",
+    "build:client": "npm --prefix client run build",
+    "build:server": "npm --prefix server run build",
+    "seed": "npm --prefix server run seed"
+  }
+}
+
